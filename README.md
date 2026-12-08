@@ -4,23 +4,23 @@
 
 <p align="center">I build desktop tools for music and interactive projects for the web.</p>
 
-## Featured project · [TabSnap](https://github.com/DR-INTEL/Tab-Snap)
+## Featured project · [Music Visualizer Studio](https://github.com/DR-INTEL/Music_Visualizer_Studio)
 
-**Turn guitar lesson videos into practice-ready PDFs.** Capture the tabs shown in a video, stitch overlapping fragments, and lay out the score for print. All media processing stays on your device.
+**Create audio-reactive lyric videos and render them locally at up to 4K 60 FPS.** Arrange layers on a freeform canvas, add spectrum and waveform visualizations, and sync lyrics to your music.
 
-[Windows x64 pre-release](https://github.com/DR-INTEL/Tab-Snap/releases/tag/v1.0.1-rc.1) · [简体中文](https://github.com/DR-INTEL/Tab-Snap/blob/main/README.zh-CN.md)
+[Watch the demo on Bilibili](https://www.bilibili.com/video/BV1mC1VzJEhY/) · [简体中文](https://github.com/DR-INTEL/Music_Visualizer_Studio/blob/main/README.zh-CN.md)
 
 <p align="center">
-  <a href="https://github.com/DR-INTEL/Tab-Snap">
-    <img src="https://raw.githubusercontent.com/DR-INTEL/Tab-Snap/main/docs/media/tabsnap-windows.png" width="720" alt="TabSnap for Windows showing a guitar lesson and the selected score region">
+  <a href="https://github.com/DR-INTEL/Music_Visualizer_Studio">
+    <img src="https://raw.githubusercontent.com/DR-INTEL/Music_Visualizer_Studio/main/docs/images/desktop-canvas.jpg" width="720" alt="Music Visualizer Studio canvas showing a vinyl layout and bilingual lyrics">
   </a>
 </p>
 
 ## More projects
 
-### [Music Visualizer Studio](https://github.com/DR-INTEL/Music_Visualizer_Studio)
+### [TabSnap](https://github.com/DR-INTEL/Tab-Snap)
 
-Build audio-reactive lyric videos on a freeform canvas and render locally at up to 4K 60 FPS. [Watch the demo](https://www.bilibili.com/video/BV1mC1VzJEhY/)
+Turn guitar lesson videos into practice-ready PDFs by capturing onscreen tabs, stitching overlaps, and laying out the score for print. All processing runs locally. [Windows x64 pre-release](https://github.com/DR-INTEL/Tab-Snap/releases/tag/v1.0.1-rc.1) · [简体中文](https://github.com/DR-INTEL/Tab-Snap/blob/main/README.zh-CN.md)
 
 ### [CS2 Map Guesser](https://github.com/DR-INTEL/CS2_MapGuesser)
 
