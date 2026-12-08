@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title description">
+  <title id="title">DR-INTEL · Mr. Yang</title>
+  <desc id="description">A dark indigo banner with an electric blue and violet audio waveform.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101426"/>
+      <stop offset=".52" stop-color="#0b0b1b"/>
+      <stop offset="1" stop-color="#1a1032"/>
+    </linearGradient>
+    <radialGradient id="aura" gradientTransform="translate(0 .34) scale(1 .5)" cx=".78" cy=".34" r=".58">
+      <stop stop-color="#6b32ca" stop-opacity=".56"/>
+      <stop offset=".55" stop-color="#342073" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#161229" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueAura">
+      <stop stop-color="#2359be" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#2359be" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal" x1="475" y1="203" x2="920" y2="77" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36bcff" stop-opacity=".25"/>
+      <stop offset=".23" stop-color="#75ddff"/>
+      <stop offset=".56" stop-color="#8c8bff"/>
+      <stop offset=".79" stop-color="#d187ff"/>
+      <stop offset="1" stop-color="#fda2ff" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="name" x1="52" y1="82" x2="467" y2="175" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".63" stop-color="#e0e9ff"/>
+      <stop offset="1" stop-color="#b5afff"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="960" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39496e"/>
+      <stop offset=".5" stop-color="#282642"/>
+      <stop offset="1" stop-color="#615094"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#aab5ff" stroke-opacity=".14"/>
+    </pattern>
+    <radialGradient id="gridFade" cx=".79" cy=".49" r=".57">
+      <stop offset=".22" stop-color="white"/>
+      <stop offset="1" stop-color="black"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="960" height="260" fill="url(#gridFade)"/>
+    </mask>
+    <clipPath id="bounds">
+      <rect width="960" height="260" rx="18"/>
+    </clipPath>
+    <filter id="glow" x="-25%" y="-50%" width="150%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <path id="wave" d="M464 164H499L511 156L523 168L535 148L547 173L559 138L571 182L583 126L595 192L607 109L619 203L631 92L643 213L655 65L667 224L679 50L691 232L703 36L715 226L727 57L739 209L751 80L763 193L775 95L787 175L799 111L811 157L823 121L835 149L847 130L859 142L871 134H920"/>
+  </defs>
+
+  <g clip-path="url(#bounds)">
+    <rect width="960" height="260" fill="url(#background)"/>
+    <rect width="960" height="260" fill="url(#aura)"/>
+    <ellipse cx="516" cy="238" rx="347" ry="204" fill="url(#blueAura)"/>
+    <rect width="960" height="260" fill="url(#grid)" mask="url(#gridMask)"/>
+
+    <g fill="none" stroke="#ad9eff">
+      <path d="M488 179H531L598 112H653L728 37H920M488 196H552L612 136H677L752 61H920M489 212H574L619 167H696L775 88H920" opacity=".16"/>
+      <path d="M513 222H584L639 167H665M781 176H814L849 211H922M816 77H861L897 41H922" opacity=".37"/>
+      <path d="M721 17V243M479 134H931" opacity=".24" stroke-dasharray="2 6"/>
+      <circle cx="721" cy="134" r="92" opacity=".16"/>
+      <circle cx="721" cy="134" r="105" opacity=".14" stroke-dasharray="2 9"/>
+    </g>
+
+    <g fill="#b0b3f8">
+      <circle cx="513" cy="222" r="2" opacity=".64"/>
+      <circle cx="849" cy="211" r="2" opacity=".55"/>
+      <circle cx="861" cy="77" r="2" opacity=".65"/>
+      <circle cx="920" cy="134" r="2.5" opacity=".8"/>
+    </g>
+
+    <g fill="none" stroke="url(#signal)" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#wave" stroke-width="15" opacity=".85" filter="url(#glow)"/>
+      <use href="#wave" stroke-width="2.5"/>
+    </g>
+    <circle cx="703" cy="36" r="3.5" fill="#e1ceff"/>
+
+    <path d="M54 66H82" stroke="#88b9ff" stroke-width="2" stroke-linecap="round"/>
+    <text x="95" y="72" fill="#bfcfff" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="3">MR. YANG</text>
+    <text x="50" y="156" fill="url(#name)" font-family="system-ui, Segoe UI, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">DR-INTEL</text>
+    <path d="M54 185H144L151 192H212M54 193H112" fill="none" stroke="#7c82cc" stroke-opacity=".54" stroke-linecap="round"/>
+  </g>
+
+  <rect x=".5" y=".5" width="959" height="259" rx="17.5" fill="none" stroke="url(#frame)"/>
+</svg>
